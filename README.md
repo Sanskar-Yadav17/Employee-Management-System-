@@ -1,7 +1,7 @@
-# Employee-Management-System-
+# Smart Employee Record Management System
 Python and MySQL based Employee Management System for managing employee records and understanding CRUD operations.
 
-# Employee Management System (Python + MySQL)
+# Smart Employee Record Management System (Python + MySQL)
 
 ## Overview
 
